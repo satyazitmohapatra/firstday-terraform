@@ -1,0 +1,5 @@
+.terraform/
+.terraform.lock.hcl
+terraform.tfstate*
+*.tfvarsUntitled-1.txt
+Untitled-1.txt
